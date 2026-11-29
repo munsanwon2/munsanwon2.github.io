@@ -19,7 +19,7 @@ In the field of cryptographic and MPC (Multi-Party Computation) protocols, I am 
 - **Isogeny-based cryptography**
 - Mathematical aspects of post-quantum cryptography
 - Computational number theory and algebraic geometry
-- Security foundations of cryptographic and MPC protocols
+- Foundations and security of cryptographic and MPC protocols
 - E-voting protocols
 
 ## 📚 Publications {#publications}
@@ -28,7 +28,7 @@ In the field of cryptographic and MPC (Multi-Party Computation) protocols, I am 
    **Won Kim**, Jaeho Jeon, JeongHwan Lee, Suseong Lee, Young-Sik Kim, Changmin Lee — Preprint ([paper](https://eprint.iacr.org/2026/2508))
 
 7\. SoK: A Unified Framework for Analyzing Coercion Resistance in Electronic Voting  
-   Wonseok Choi, **Won Kim**, Changmin Lee — Under Review
+   Wonseok Choi, **Won Kim**, Changmin Lee — Under Review ([paper](https://eprint.iacr.org/2026/2951))
 
 6\. INKE: Isogeny-Based PKE Using Intermediate Curves  
    Hyeonhak Kim, **Won Kim**, Changmin Lee, Suhri Kim, Seokhie Hong, Sangjin Lee — Under Review ([paper](https://eprint.iacr.org/2025/1458))

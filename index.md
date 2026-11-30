@@ -36,8 +36,8 @@ In the field of cryptographic and MPC (Multi-Party Computation) protocols, I am 
 5\. SPRITZ: A Short PRISM-Based Threshold Signature via Zero-Knowledge Proof  
    Hyeonhak Kim, **Won Kim**, Changmin Lee — Preprint ([paper](https://eprint.iacr.org/2026/945))
 
-4\. Compact Quaternion Algorithms for SQIsign  
-   **Won Kim**, Changmin Lee, Hyunwoo Yoo — Preprint ([paper](https://eprint.iacr.org/2026/1031))
+4\. SQIsign with Fixed-Precision Integer Arithmetic and Compact Quaternion Algorithms  
+   **Won Kim**, JeongHwan Lee, Hyeonhak Kim, Hyunwoo Yoo, Changmin Lee — Under Review ([paper](https://eprint.iacr.org/2026/1031))
 
 3\. SMART: Small-Modulus Adaptive Recovery Threshold Decryption for Highly Available HSM  
    JeongHwan Lee, **Won Kim**, Changmin Lee — Unpublished Manuscript

@@ -30,7 +30,7 @@ In the field of cryptographic and MPC (Multi-Party Computation) protocols, I am 
 7\. SoK: A Unified Framework for Analyzing Coercion Resistance in Electronic Voting  
    Wonseok Choi, **Won Kim**, Changmin Lee — Under Review ([paper](https://eprint.iacr.org/2026/2951))
 
-6\. INKE: Isogeny-Based PKE Using Intermediate Curves  
+6\. INKE: An Intermediate-Curve Variant of POKE with AIM-Based IND-CPA Security  
    Hyeonhak Kim, **Won Kim**, Changmin Lee, Suhri Kim, Seokhie Hong, Sangjin Lee — Under Review ([paper](https://eprint.iacr.org/2025/1458))
 
 5\. SPRITZ: A Short PRISM-Based Threshold Signature via Zero-Knowledge Proof  

@@ -25,7 +25,7 @@ In the field of cryptographic and MPC (Multi-Party Computation) protocols, I am 
 ## 📚 Publications {#publications}
 
 8\. Power Analysis on SQIsign via Ideal Reconstruction with Quaternion Leakages  
-   **Won Kim**, Jaeho Jeon, JeongHwan Lee, Suseong Lee, Young-Sik Kim, Changmin Lee — Preprint ([paper](https://eprint.iacr.org/2026/2508))
+   **Won Kim**, Jaeho Jeon, JeongHwan Lee, Suseong Lee, Young-Sik Kim, Changmin Lee — Under Review ([paper](https://eprint.iacr.org/2026/2508))
 
 7\. SoK: A Unified Framework for Analyzing Coercion Resistance in Electronic Voting  
    Wonseok Choi, **Won Kim**, Changmin Lee — Under Review ([paper](https://eprint.iacr.org/2026/2951))

@@ -24,23 +24,20 @@ In the field of cryptographic and MPC (Multi-Party Computation) protocols, I am 
 
 ## 📚 Publications {#publications}
 
-8\. Power Analysis on SQIsign via Ideal Reconstruction with Quaternion Leakages  
+7\. Power Analysis on SQIsign via Ideal Reconstruction with Quaternion Leakages  
    **Won Kim**, Jaeho Jeon, JeongHwan Lee, Suseong Lee, Young-Sik Kim, Changmin Lee — Under Review ([paper](https://eprint.iacr.org/2026/2508))
 
-7\. SoK: A Unified Framework for Analyzing Coercion Resistance in Electronic Voting  
+6\. SoK: A Unified Framework for Analyzing Coercion Resistance in Electronic Voting  
    Wonseok Choi, **Won Kim**, Changmin Lee — Under Review ([paper](https://eprint.iacr.org/2026/2951))
 
-6\. INKE: An Intermediate-Curve Variant of POKE with AIM-Based IND-CPA Security  
+5\. INKE: An Intermediate-Curve Variant of POKE with AIM-Based IND-CPA Security  
    Hyeonhak Kim, **Won Kim**, Changmin Lee, Suhri Kim, Seokhie Hong, Sangjin Lee — Under Review ([paper](https://eprint.iacr.org/2025/1458))
 
-5\. SPRITZ: A Short PRISM-Based Threshold Signature via Zero-Knowledge Proof  
+4\. SPRITZ: A Short PRISM-Based Threshold Signature via Zero-Knowledge Proof  
    Hyeonhak Kim, **Won Kim**, Changmin Lee — Preprint ([paper](https://eprint.iacr.org/2026/945))
 
-4\. SQIsign with Fixed-Precision Integer Arithmetic and Compact Quaternion Algorithms  
+3\. SQIsign with Fixed-Precision Integer Arithmetic and Compact Quaternion Algorithms  
    **Won Kim**, JeongHwan Lee, Hyeonhak Kim, Hyunwoo Yoo, Changmin Lee — Under Review ([paper](https://eprint.iacr.org/2026/1031))
-
-3\. SMART: Small-Modulus Adaptive Recovery Threshold Decryption for Highly Available HSM  
-   JeongHwan Lee, **Won Kim**, Changmin Lee — Unpublished Manuscript
 
 2\. Asynchronous Lagrange-Based Threshold FHE with Smaller Modulus Overhead  
    **Won Kim**, Changmin Lee, JeongHwan Lee, Alain Passelègue, Damien Stehlé — **CRYPTO 2026** ([paper](https://eprint.iacr.org/2026/973))
@@ -59,7 +56,7 @@ In the field of cryptographic and MPC (Multi-Party Computation) protocols, I am 
 
 ## 📢 Talks {#talks}
 
-3\. Compact Quaternion Algorithms for SQIsign — MathPQC 2026  
+3\. Compact Quaternion Algorithms for SQIsign — MathPQC 2026 ([slides]({{ '/assets/slides/3-compact-quaternion-algorithms-for-sqisign-mathpqc-2026.pdf' | relative_url }}))  
 2\. Can we Thresholdize Module Action? (Lightning Talk) — Isogenies of Abelian Varieties & Applications to Post-Quantum Cryptography ([slides]({{ '/assets/slides/2-can-we-thresholdize-module-action-epfl-workshop-2026.pdf' | relative_url }}))  
 1\. SQIsign with Fixed-Precision Integer Arithmetic — PKC 2026 ([slides]({{ '/assets/slides/1-sqisign-fixed-precision-integer-arithmetic-pkc-2026.pdf' | relative_url }}))
 
